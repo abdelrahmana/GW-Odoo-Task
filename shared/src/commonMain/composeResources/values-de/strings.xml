@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="en">English</string>
+    <string name="lt">Lietuvių</string>
+    <string name="de">Deutsch</string>
+    <string name="back">Zurück</string>
+    <string name="login">Login</string>
+    <string name="register">Registrieren</string>
+    <string name="consent_title">Willkommen!</string>
+    <string name="no_data_available">Keine daten verfügbar</string>
+    <string name="logout">Ausloggen</string>
+    <string name="not_lokalised">Nicht lokalisiert</string>
+    <string name="copyright">© 2024 KOSTAL Solar Electric</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="hello">Hallo!</string>
+    <string name="consent">Lass uns Zustimmung finden</string>
+    <string name="wait_for_installer">Warten auf den Installateur</string>
+    <string name="connection_problem_title">Verbindungsproblem</string>
+    <string name="connection_problem_description">Es scheint ein Problem mit der Verbindung zu geben und wir können derzeit keine Informationen zu Ihren Pflanzen abrufen.
+Bitte überprüfen Sie Ihre Internetverbindung oder versuchen Sie es später erneut.</string>
+    <string name="no_devices_title">Kein Gerät registriert</string>
+    <string name="no_devices_description">Für diese Anlage wurde noch kein Überwachungsgerät hinzugefügt. Bitte fügen Sie ein Gerät im KOSTAL Solar Portal hinzu oder warten Sie auf Ihren Installateur.</string>
+    <string name="no_plant_title">Keine Anlage registriert</string>
+    <string name="no_plant_description">In Ihrem Terminal-Konto wurde noch keine Anlage zur Überwachung registriert. Bitte erstellen Sie selbst eine Anlage oder warten Sie, bis sie Ihnen von Ihrem Installateur zugewiesen wird.</string>
+    <string name="privacy_policy_url">https://www.kostal-solar-electric.com/de/datenschutz/datenschutz-solar-app/</string>
+    <string name="my_plants">Meine kraftwerke</string>
+    <string name="usage_value_in_percent">%1$s %</string>
+    <string name="last_contact">letzter Kontakt</string>
+    <string name="firmware_version">Firmware-version</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120161206554",
+    "project_id": "crashlyticsdemo-75c6a",
+    "storage_bucket": "crashlyticsdemo-75c6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120161206554:android:6ace41f92f0cd6f4aeeca3",
+        "android_client_info": {
+          "package_name": "com.example.testapp.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD86M9hECytSgv8Qnf8Aif0kn_ZCRlVCCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

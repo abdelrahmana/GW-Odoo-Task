@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="app_name" translatable="false">Kostal v3</string>
+    <string name="en">English</string>
+    <string name="lt">Lietuvių</string>
+    <string name="de">Deutsch</string>
+    <string name="back">Back</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="consent_title">Welcome back!</string>
+    <string name="no_data_available">No data available</string>
+    <string name="logout">Logout</string>
+    <string name="not_lokalised">Not lokalised</string>
+    <string name="copyright">© 2024 KOSTAL Solar Electric</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="hello">Hello!</string>
+    <string name="consent">Let's find consent</string>
+    <string name="wait_for_installer">Wait for installer</string>
+    <string name="connection_problem_title">Problem with Connection</string>
+    <string name="connection_problem_description">It seems that there is a problem with the connection and we are currently not able to get your plants information.
+Please check if your internet connection is working or try again later.</string>
+    <string name="no_devices_title">No Device registered</string>
+    <string name="no_devices_description">No device for monitoring has yet been added to this plant. Please add a device in the KOSTAL Solar Portal or wait for your installer.</string>
+    <string name="no_plant_title">No Plant registered</string>
+    <string name="no_plant_description">No plant for monitoring has yet been registered in your terminal account. Please create a plant by yourself or wait for it to be assigned to you by your installer. </string>
+    <string name="privacy_policy_url">https://www.kostal-solar-electric.com/en/data-protection/privacy-note-solar-app/</string>
+    <string name="my_plants">My plants</string>
+    <string name="usage_consumption">Consumption</string>
+    <string name="usage_production">Production</string>
+    <string name="usage_wall_box">Wallbox</string>
+    <string name="usage_value_in_percent">%1$s %</string>
+    <string name="usage_from_grid">from Grid</string>
+    <string name="usage_from_battery">from Battery</string>
+    <string name="usage_from_pv">from PV</string>
+    <string name="usage_feed_in">Feed In</string>
+    <string name="usage_battery_charge">Battery charge</string>
+    <string name="usage_direct_consumption">Direct consumption</string>
+    <string name="usage_value_no_battery">-</string>
+    <string name="app_settings">App Settings</string>
+    <string name="terminal_account">Terminal Account</string>
+    <string name="kostal_service">KOSTAL Service</string>
+    <string name="data_privacy">Data Privacy</string>
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="licences">Licences</string>
+    <string name="imprint">Imprint</string>
+    <string name="self_consumption">Self Consumption</string>
+    <string name="autarky">Autarky</string>
+    <string name="percent" translatable="false">%</string>
+    <string name="dash" translatable="false">-</string>
+    <string name="euro" translatable="false">€</string>
+    <string name="last_contact">Last Contact</string>
+    <string name="month_abbreviation_short_jan">Jan</string>
+    <string name="month_abbreviation_short_feb">Feb</string>
+    <string name="month_abbreviation_short_mar">Mar</string>
+    <string name="month_abbreviation_short_apr">Apr</string>
+    <string name="month_abbreviation_short_may">May</string>
+    <string name="month_abbreviation_short_jun">Jun</string>
+    <string name="month_abbreviation_short_jul">Jul</string>
+    <string name="month_abbreviation_short_aug">Aug</string>
+    <string name="month_abbreviation_short_sep">Sep</string>
+    <string name="month_abbreviation_short_oct">Oct</string>
+    <string name="month_abbreviation_short_nov">Nov</string>
+    <string name="month_abbreviation_short_dec">Dec</string>
+    <string name="flow_chart_title">Flow chart</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="devices">Devices</string>
+    <string name="co2_savings">CO2 Savings</string>
+    <string name="battery_soc">Battery SoC</string>
+    <string name="revenue">Revenue</string>
+    <string name="cost_savings">Cost savings</string>
+    <string name="inputs">inputs</string>
+    <string name="firmware_version">Firmware version</string>
+    <string name="web_server">Webserver</string>"
+    <string name="remote_access">Remote Access Control</string>"
+    <string name="empty_result">""</string>
+    <string name="too_short">too short</string>
+    <string name="warning_password">Looks okay, but consider more detail</string>
+    <string name="password_fine">Looks good!</string>
+    <string name="name_couldnt_empty">Name can't be empty</string>
+    <string name="name_too_short">Name is too short</string>
+    <string name="letter_only">Name must only contain letters</string>
+    <string name="warning_name">Name is okay, but could be longer</string>
+    <string name="location_empty">Location can't be empty</string>
+    <string name="location_name_short">Location name is too short</string>
+    <string name="location_error">Location must not contain special characters</string>
+    <string name="location_warning">Consider adding more detail</string>
+    <string name="inactive_devices">Inactive Devices</string>
+
+
+</resources>

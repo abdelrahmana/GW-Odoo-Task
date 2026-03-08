@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="en">English</string>
+    <string name="lt">Lietuvių</string>
+    <string name="de">Deutsch</string>
+    <string name="back">Atgal</string>
+    <string name="login">Prisijungti</string>
+    <string name="register">Registracija</string>
+    <string name="consent_title">Sveiki sugrįžę!</string>
+    <string name="no_data_available">Nėra duomenų</string>
+    <string name="logout">Atsijungti</string>
+    <string name="not_lokalised">Ne lokalizuotas</string>
+    <string name="copyright">© 2024 KOSTAL Solar Electric</string>
+    <string name="privacy_policy">Privatumo politika</string>
+    <string name="hello">Labas!</string>
+    <string name="consent">Suraskime sutikimą</string>
+    <string name="wait_for_installer">Palaukite diegėjo</string>
+    <string name="connection_problem_title">Ryšio problema</string>
+    <string name="connection_problem_description">Panašu, kad kyla ryšio problema, todėl šiuo metu negalime gauti informacijos apie jūsų augalus.
+Patikrinkite, ar veikia jūsų interneto ryšys, arba bandykite dar kartą vėliau.</string>
+    <string name="no_devices_title">Nėra užregistruotų įrenginių</string>
+    <string name="no_devices_description">Šiame objekte dar nebuvo pridėta jokių stebėjimo įrenginių. Pridėkite įrenginį KOSTAL Saulės portale arba palaukite, kol tai padarys jūsų montuotojas.</string>
+    <string name="no_plant_title">Nėra užregistruotų objektų</string>
+    <string name="no_plant_description">Į jūsų terminalo paskyrą dar nebuvo užregistruotas joks objektas stebėjimui. Susikurkite objektą patys arba palaukite, kol jis jums bus priskirtas montuotojo.</string>
+    <string name="privacy_policy_url">https://www.kostal-solar-electric.com/en/data-protection/privacy-note-solar-app/</string>
+    <string name="my_plants">Mano saulės elektrinės</string>
+    <string name="usage_value_in_percent">%1$s %</string>
+    <string name="month_abbreviation_short_jan">Sau</string>
+    <string name="month_abbreviation_short_feb">Vas</string>
+    <string name="month_abbreviation_short_mar">Kov</string>
+    <string name="month_abbreviation_short_apr">Bal</string>
+    <string name="month_abbreviation_short_may">Geg</string>
+    <string name="month_abbreviation_short_jun">Bir</string>
+    <string name="month_abbreviation_short_jul">Lie</string>
+    <string name="month_abbreviation_short_aug">Rugp</string>
+    <string name="month_abbreviation_short_sep">Rugs</string>
+    <string name="month_abbreviation_short_oct">Spa</string>
+    <string name="month_abbreviation_short_nov">Lap</string>
+    <string name="month_abbreviation_short_dec">Gru</string>
+    <string name="last_contact">Paskutinis kontaktas</string>
+    <string name="firmware_version">Programinės įrangos versija</string>
+</resources>
